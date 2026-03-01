@@ -1,0 +1,6 @@
+{
+  "name": "test-vitest",
+  "type": "test",
+  "value": "vitest",
+  "description": "Vitest testing framework"
+}

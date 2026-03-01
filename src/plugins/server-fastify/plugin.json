@@ -1,0 +1,6 @@
+{
+  "name": "server-fastify",
+  "type": "server",
+  "value": "fastify",
+  "description": "Fastify HTTP server"
+}

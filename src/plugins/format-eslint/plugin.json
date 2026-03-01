@@ -1,0 +1,6 @@
+{
+  "name": "format-eslint",
+  "type": "format",
+  "value": "eslint",
+  "description": "ESLint with TypeScript support"
+}

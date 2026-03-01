@@ -1,0 +1,6 @@
+{
+  "name": "db-pgpromise",
+  "type": "db",
+  "value": "pgpromise",
+  "description": "PostgreSQL with pg-promise"
+}

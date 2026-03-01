@@ -1,0 +1,6 @@
+{
+  "name": "db-drizzle",
+  "type": "db",
+  "value": "drizzle",
+  "description": "PostgreSQL with Drizzle ORM"
+}

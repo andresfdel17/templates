@@ -1,0 +1,6 @@
+{
+  "name": "format-biome",
+  "type": "format",
+  "value": "biome",
+  "description": "Biome linter and formatter"
+}

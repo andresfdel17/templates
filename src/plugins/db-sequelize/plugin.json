@@ -1,0 +1,6 @@
+{
+  "name": "db-sequelize",
+  "type": "db",
+  "value": "sequelize",
+  "description": "PostgreSQL with Sequelize ORM"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "test-jest",
+  "type": "test",
+  "value": "jest",
+  "description": "Jest testing framework with ts-jest"
+}

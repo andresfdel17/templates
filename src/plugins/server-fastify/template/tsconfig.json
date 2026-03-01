@@ -1,0 +1,27 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "outDir": "dist",
+        "baseUrl": "src",
+        "strict": true,
+        "esModuleInterop": true,
+        "emitDecoratorMetadata": true,
+        "experimentalDecorators": true,
+        "skipLibCheck": true,
+        "removeComments": true,
+        "inlineSourceMap": true,
+        "inlineSources": true,
+        "paths": {
+            "@application/*": ["application/*"],
+            "@domain/*": ["domain/*"],
+            "@infrastructure/*": ["infrastructure/*"],
+            "@configuration": ["configuration/index"],
+            "@configuration/*": ["configuration/*"],
+            "@util": ["util/index"],
+            "@util/*": ["util/*"]
+        }
+    },
+    "exclude": ["node_modules", "dist"]
+}
